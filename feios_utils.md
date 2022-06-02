@@ -36,5 +36,10 @@ Hi
 * `run` accepts a list of string,which must be commands(or receiving ERR002).
 * `runbatch` accepts a path,to the file you want to run.
 * `load_cmd` loads only 1 command.  
+
+#### Extensions
+* **WARNING** Experimental feature. Now it is not stable.
+* **WARNING** Known bugs exists.
+* Now there's only `load_ext` which supports only py extensions.
 Signed:fyc  
-Last updated:May 5.27,2022  
+Last updated:May 6.2,2022  
