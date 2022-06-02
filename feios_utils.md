@@ -35,6 +35,6 @@ Hi
 * Three functions for executing:`run`,`runbatch` and `load_cmd`.
 * `run` accepts a list of string,which must be commands(or receiving ERR002).
 * `runbatch` accepts a path,to the file you want to run.
-* `load_cmd` loads only 1 command.
+* `load_cmd` loads only 1 command.  
 Signed:fyc  
 Last updated:May 5.27,2022  
