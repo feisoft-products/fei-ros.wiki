@@ -40,6 +40,6 @@ Hi
 #### Extensions
 * **WARNING** Experimental feature. Now it is not stable.
 * **WARNING** Known bugs exists.
-* Now there's only `load_ext` which supports only py extensions.
+* Now there's only `load_ext` which supports only py extensions.  
 Signed:fyc  
 Last updated:May 6.2,2022  
