@@ -19,7 +19,7 @@ That is the topic of this doc.
 * Two print functions:`out` and `outline`.
 * `out` is to print on the same line.
 ```python
->>>from feios_utils import *
+>>>from feios_utils.funcs import *
 >>>out('Hello');out('Goodbye')
 HelloGoodbye>>>
 ```
