@@ -11,7 +11,8 @@ So...
 He still put the functions into different packages,but this time,***feios_utils***.  
 That is the topic of this doc.  
 
-
+*WARNING* The following API is deprecated.
+*WARNING* To look at the later one,see [here](https://github.com/feisoft-products/fei-ros/wiki/feios_utils.stdapi).
 ## Usage
 ### Console
 * For console commands,now there are five of them.
