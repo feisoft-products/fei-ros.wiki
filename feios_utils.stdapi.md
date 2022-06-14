@@ -17,11 +17,11 @@ something>>>
 -------------------------------
 
 #### Running
-* `run` runs a list of commands.
-* `runbatch` runs from file and convert them into commands.
-* `load_cmd` loads one command.
+* `run` runs a list of commands. (run(l :list[str])
+* `runbatch` runs from file and convert them into commands. (runbatch(pof {note :path-to-file}))
+* `load_cmd` loads one command. (load_cmd(cmd :str))
 
 #### Miscellaneous
-* `run_expr` runs a math expression.
-* `clear` cleans the console.
+* `run_expr` runs a math expression.  (run_expr(expr :str))
+* `clear` cleans the console. (no args)
 
